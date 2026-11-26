@@ -7,7 +7,7 @@ define('RECIPIENT_EMAIL', 'youremail@mail.com');
 // TODO: set a sender address on your own domain (many hosts reject mail without one).
 define('SENDER_EMAIL', 'no-reply@yourdomain.com');
 
-$back = 'index-onepage.html';
+$back = 'index.html';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: ' . $back . '#distributor');

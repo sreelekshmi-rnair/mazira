@@ -313,3 +313,104 @@
 .whatsapp-float:hover{
   transform: scale(1.08);
 }
+
+/* ================= RESPONSIVE (tablet & phone) ================= */
+
+/* Header: logo left, menu button right, on one line */
+@media only screen and (max-width: 991px){
+  .main-header .nav-right{
+    display: none;
+  }
+  .main-header .outer-box{
+    flex-wrap: nowrap;
+  }
+  .main-header .logo-box{
+    padding: 18px 0px;
+  }
+  .main-header .logo-box .logo{
+    max-width: 170px;
+  }
+}
+@media only screen and (max-width: 599px){
+  .main-header .outer-box{
+    display: flex;
+    padding: 0px 15px;
+  }
+  .main-header .logo-box .logo{
+    margin: 0px;
+    max-width: 150px;
+  }
+}
+
+/* Hero: text first on a clean white area, full photo underneath (no text over the bottles) */
+@media only screen and (max-width: 991px){
+  .banner-carousel .slide-item .image-layer.mazira-hero{
+    background-size: 100% auto;
+    background-position: center bottom;
+  }
+  .banner-carousel .slide-item .image-layer.mazira-hero:after{
+    display: none;
+  }
+  .banner-carousel .content-box{
+    max-width: 100%;
+    padding: 40px 0px calc(42.85vw + 30px) 0px;   /* bottom space = photo height (photo is 2.33:1) */
+  }
+}
+@media only screen and (max-width: 499px){
+  .banner-carousel .content-box h2{
+    font-size: 30px;
+    line-height: 38px;
+    margin-bottom: 15px;
+  }
+  .banner-carousel .content-box p{
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 25px;
+  }
+  .banner-carousel .content-box .btn-box .theme-btn{
+    padding-left: 26px;
+    padding-right: 26px;
+  }
+}
+
+/* Section headings a little smaller on phones */
+@media only screen and (max-width: 499px){
+  .sec-title h2,
+  .feature-section .title-text h2{
+    font-size: 30px;
+    line-height: 38px;
+  }
+  .distributor-section{
+    padding: 70px 0px 60px 0px;
+  }
+  .distributor-section .distributor-form h3{
+    font-size: 22px;
+  }
+}
+
+/* WhatsApp button smaller on phones */
+@media only screen and (max-width: 767px){
+  .whatsapp-float{
+    width: 50px;
+    height: 50px;
+    font-size: 26px;
+    left: 15px;
+    bottom: 15px;
+  }
+}
+
+/* Tablet/phone: don't let the feature box and the banner's bottom wave cover the hero photo */
+@media only screen and (max-width: 991px){
+  .banner-section .shape{
+    display: none;
+  }
+  .feature-section{
+    padding-top: 40px;
+  }
+  .feature-section .inner-container{
+    margin-top: 0px;
+  }
+  .banner-carousel .content-box{
+    padding-bottom: calc(42.85vw + 10px);
+  }
+}
