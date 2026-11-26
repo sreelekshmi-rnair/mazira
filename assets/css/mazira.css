@@ -1,0 +1,315 @@
+/* Mazira overrides */
+
+/* header: remove the template's white wave that hangs over the banner */
+.main-header .header-lower .shape{
+  display: none;
+}
+
+/* hero: bright water photo with dark text */
+.banner-section{
+  background-color: #ffffff;
+}
+/* fit the image to the banner WIDTH so the bottles keep their real size;
+   any extra banner height shows as white above the image (the photo's top is white) */
+.banner-carousel .slide-item .image-layer.mazira-hero{
+  background-color: #ffffff;
+  background-size: 100% auto;
+  background-position: center bottom;
+}
+/* desktop: banner height matches the image shape (1916x821 = 42.85% of width),
+   text vertically centred, so there is no empty white band above the image */
+@media only screen and (min-width: 992px){
+  .banner-carousel .slide-item{
+    display: flex;
+    align-items: center;
+    min-height: 42.85vw;
+  }
+  .banner-carousel .slide-item .auto-container{
+    width: 100%;
+  }
+  .banner-carousel .content-box{
+    max-width: 620px;               /* headline on 2 lines instead of 3 */
+    padding: 60px 0px 90px 0px;     /* template default was 212px / 240px */
+  }
+}
+/* tablets/phones: the banner is much taller than wide, so fill it and keep the bottles in view */
+@media only screen and (max-width: 991px){
+  .banner-carousel .slide-item .image-layer.mazira-hero{
+    background-size: cover;
+    background-position: right bottom;
+  }
+  .banner-carousel .content-box{
+    padding: 100px 0px 140px 0px;
+  }
+}
+/* soft white fade on the left only, so text reads over the wave without dulling the photo */
+.banner-carousel .slide-item .image-layer.mazira-hero:after{
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.3) 35%, rgba(255,255,255,0) 55%);
+}
+.banner-carousel .slide-item .content-box h2{
+  color: #002c8f;
+}
+.banner-carousel .slide-item .content-box p{
+  color: #0b2a5b;
+  font-weight: 600;
+}
+.banner-carousel .content-box .btn-box .banner-btn{
+  border-color: #002c8f;
+  color: #002c8f !important;
+  background: rgba(255,255,255,0.6);
+}
+/* hover: fill navy instead of the template's white (invisible on a light photo) */
+.banner-carousel .content-box .btn-box .theme-btn:before{
+  background-color: #002c8f;
+}
+.banner-carousel .content-box .btn-box .theme-btn:hover{
+  color: #ffffff !important;
+}
+
+@media only screen and (max-width: 991px){
+  .banner-carousel .slide-item .image-layer.mazira-hero:after{
+    background: rgba(255,255,255,0.55);
+  }
+}
+
+/* product cards: square bottle photos fill the card width */
+.shop-block-one .inner-box .image-box img{
+  width: 100%;
+  height: auto;
+}
+
+/* About Mazira photo (bottling line): fixed design size, scales down on small screens */
+#about .image-box img{
+  width: 732px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 44, 143, 0.12);
+}
+
+/* CTA: labelled Mazira bottles shown as a rounded white card on the dark-blue strip */
+.cta-section .image-box img{
+  width: 585px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Our Vision: brand navy-to-ocean gradient (replaces the template's grey placeholder image) */
+.chooseus-section .bg-layer{
+  background: linear-gradient(135deg, #001f66 0%, #002c8f 45%, #0a6fc2 100%);
+}
+
+/* Ambady Group photo: scale to its column so it never covers the text */
+#ambady-group .image-box img{
+  width: 615px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 44, 143, 0.12);
+}
+
+/* product cards: space between rows (template only had one row, so no bottom margin) */
+.shop-section .shop-block{
+  margin-bottom: 50px;
+}
+.shop-block-one .inner-box{
+  box-shadow: 0px 8px 25px 0px rgba(0, 44, 143, 0.08);
+  border-radius: 20px;
+}
+/* transparent bottle cut-outs sit on a soft light-blue panel inside the white card */
+.shop-block-one .inner-box .image-box{
+  background: linear-gradient(180deg, #ffffff 0%, #eaf6fd 100%);
+  border-radius: 16px;
+  padding: 20px 10px 10px;
+}
+
+/* Mazira logo sizes (logo images are high-resolution, so set display widths here) */
+.main-header .logo-box .logo{
+  max-width: 210px;
+}
+.sticky-header .logo-box .logo{
+  max-width: 160px;
+}
+.mobile-menu .nav-logo img{
+  width: 190px;
+  max-width: 100%;
+}
+.main-footer .logo-widget .footer-logo img{
+  width: 210px;
+  max-width: 100%;
+}
+
+/* ===== Become a Distributor ===== */
+.distributor-section{
+  position: relative;
+  padding: 110px 0px 100px 0px;
+  background: linear-gradient(180deg, #f2f9ff 0%, #ffffff 100%);
+}
+.distributor-section .sub-title{
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 12px;
+}
+.distributor-section .sec-title{
+  margin-bottom: 20px;
+}
+.distributor-section .intro{
+  font-size: 17px;
+  line-height: 30px;
+  margin-bottom: 35px;
+}
+.distributor-section .benefit-list{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.distributor-section .benefit-item{
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 44, 143, 0.07);
+}
+.distributor-section .benefit-item .icon{
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #00c6ff 0%, #002c8f 100%);
+}
+.distributor-section .benefit-item h4{
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.distributor-section .benefit-item p{
+  font-size: 14px;
+  line-height: 22px;
+  margin: 0;
+}
+.distributor-section .distributor-form{
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 40px 35px 25px;
+  margin-left: 20px;
+  box-shadow: 0 15px 45px rgba(0, 44, 143, 0.12);
+  border-top: 5px solid #00c6ff;
+}
+.distributor-section .distributor-form h3{
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.distributor-section .distributor-form > p{
+  margin-bottom: 25px;
+}
+.distributor-section .form-group{
+  margin-bottom: 16px;
+}
+.distributor-section input,
+.distributor-section select,
+.distributor-section textarea{
+  display: block;
+  width: 100%;
+  height: 52px;
+  font-size: 15px;
+  color: #172746;
+  background: #f4f8fc;
+  border: 1px solid #dce8f3;
+  border-radius: 10px;
+  padding: 10px 16px;
+  outline: none;
+  transition: border-color 300ms ease, background 300ms ease;
+}
+.distributor-section select{
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #002c8f 50%), linear-gradient(135deg, #002c8f 50%, transparent 50%);
+  background-position: calc(100% - 20px) 23px, calc(100% - 15px) 23px;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+.distributor-section textarea{
+  height: 100px;
+  resize: vertical;
+}
+.distributor-section input:focus,
+.distributor-section select:focus,
+.distributor-section textarea:focus{
+  border-color: #00a8e8;
+  background-color: #ffffff;
+}
+.distributor-section .message-btn .theme-btn{
+  width: 100%;
+}
+.distributor-section .form-status{
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.distributor-section .form-status.sent{
+  background: #e6f8ee;
+  color: #12723c;
+}
+.distributor-section .form-status.failed{
+  background: #fdecec;
+  color: #a12222;
+}
+@media only screen and (max-width: 991px){
+  .distributor-section .distributor-form{
+    margin-left: 0;
+    margin-top: 40px;
+  }
+}
+@media only screen and (max-width: 599px){
+  .distributor-section .benefit-list{
+    grid-template-columns: 1fr;
+  }
+  .distributor-section .distributor-form{
+    padding: 30px 20px 15px;
+  }
+}
+
+/* ===== Floating WhatsApp button (bottom-left; scroll-to-top is bottom-right) ===== */
+.whatsapp-float{
+  position: fixed;
+  left: 25px;
+  bottom: 25px;
+  z-index: 999;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff !important;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+  transition: transform 300ms ease;
+}
+.whatsapp-float:hover{
+  transform: scale(1.08);
+}
