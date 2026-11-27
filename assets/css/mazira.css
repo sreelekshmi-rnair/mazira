@@ -29,7 +29,7 @@
   }
   .banner-carousel .content-box{
     max-width: 620px;               /* headline on 2 lines instead of 3 */
-    padding: 60px 0px 90px 0px;     /* template default was 212px / 240px */
+    padding: 60px 0px 170px 0px;    /* bottom: 100px is covered by the feature box (margin-top:-100px) + 70px clear space under the buttons */
   }
 }
 /* tablets/phones: the banner is much taller than wide, so fill it and keep the bottles in view */
@@ -413,4 +413,11 @@
   .banner-carousel .content-box{
     padding-bottom: calc(42.85vw + 10px);
   }
+}
+
+/* WhatsApp logo is an inline image (always shows, no icon font needed) */
+.whatsapp-float svg{
+  width: 55%;
+  height: 55%;
+  display: block;
 }
