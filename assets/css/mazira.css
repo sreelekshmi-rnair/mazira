@@ -421,3 +421,816 @@
   height: 55%;
   display: block;
 }
+
+/* ================= MULTI-PAGE ================= */
+
+/* Inner page banner (About, Products, Distributor, Contact) */
+.mazira-page-title{
+  padding: 120px 0px 110px 0px;
+  background: linear-gradient(135deg, rgba(0,31,102,0.92) 0%, rgba(0,44,143,0.85) 50%, rgba(10,111,194,0.75) 100%),
+              url(../images/banner/hero-mazira.webp?v=2) center center / cover no-repeat;
+}
+.mazira-page-title h1{
+  color: #ffffff;
+}
+.mazira-page-title .bread-crumb li,
+.mazira-page-title .bread-crumb li a{
+  color: #cfeeff;
+}
+.mazira-page-title .bread-crumb li a:hover{
+  color: #ffffff;
+}
+.mazira-page-title .bread-crumb li:before{
+  background-color: #cfeeff;
+}
+@media only screen and (max-width: 767px){
+  .mazira-page-title{
+    padding: 70px 0px 60px 0px;
+  }
+  .mazira-page-title h1{
+    font-size: 34px;
+    line-height: 44px;
+  }
+}
+
+/* About page: Vision photo sits inside its section (nothing below to overlap) */
+.chooseus-section.no-overlap{
+  padding-bottom: 110px;
+}
+.chooseus-section.no-overlap .image-box{
+  top: 0px;
+  margin-right: 0px;
+}
+
+/* Products page: template's top padding assumed an overlapping block above */
+.shop-section.inner-page{
+  padding-top: 110px;
+}
+
+/* Contact page */
+.contact-style-two .form-inner > p{
+  margin: -25px 0px 25px 0px;
+}
+.mazira-map iframe{
+  display: block;
+  width: 100%;
+  height: 420px;
+  border: 0;
+}
+
+/* Home: distributor call-to-action strip */
+.distributor-strip{
+  padding: 90px 0px;
+  background: linear-gradient(180deg, #f2f9ff 0%, #ffffff 100%);
+}
+.distributor-strip .strip-inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #ffffff;
+  border-radius: 24px;
+  border-left: 6px solid #00c6ff;
+  padding: 40px 45px;
+  box-shadow: 0 15px 45px rgba(0, 44, 143, 0.10);
+}
+.distributor-strip .sub-title{
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 8px;
+}
+.distributor-strip h2{
+  font-size: 32px;
+  line-height: 42px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.distributor-strip p{
+  margin: 0;
+}
+@media only screen and (max-width: 767px){
+  .distributor-strip{
+    padding: 60px 0px;
+  }
+  .distributor-strip .strip-inner{
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 25px;
+  }
+  .distributor-strip h2{
+    font-size: 26px;
+    line-height: 34px;
+  }
+}
+
+/* ===== About page: group vision quote ===== */
+.group-vision{
+  padding: 0px 0px 100px 0px;
+  background: #f2f9ff;   /* continues the Ambady Group section colour */
+}
+.group-vision .quote-box{
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  background: linear-gradient(135deg, #001f66 0%, #002c8f 55%, #0a6fc2 100%);
+  border-radius: 24px;
+  padding: 55px 50px 50px;
+  box-shadow: 0 20px 50px rgba(0, 44, 143, 0.20);
+}
+.group-vision .icon{
+  font-size: 34px;
+  color: #00c6ff;
+  margin-bottom: 10px;
+}
+.group-vision .sub-title{
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #8fdcff;
+  margin-bottom: 15px;
+}
+.group-vision .quote{
+  font-family: 'Spartan', sans-serif;
+  font-size: 22px;
+  line-height: 36px;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* shared small label above section headings */
+.journey-section .sub-title,
+.brands-section .sub-title{
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 10px;
+}
+
+/* ===== Journey timeline ===== */
+.journey-section{
+  padding: 100px 0px 90px 0px;
+}
+.journey-section .sec-title{
+  margin-bottom: 60px;
+}
+.journey-section .timeline{
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+.journey-section .timeline:before{
+  content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 92px;
+  height: 3px;
+  background: linear-gradient(90deg, #00c6ff, #002c8f);
+}
+.journey-section .timeline-item{
+  position: relative;
+  text-align: center;
+}
+.journey-section .year{
+  font-family: 'Spartan', sans-serif;
+  font-size: 40px;
+  line-height: 50px;
+  font-weight: 800;
+  color: #002c8f;
+  margin-bottom: 15px;
+}
+.journey-section .dot{
+  position: relative;
+  z-index: 1;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #00c6ff 0%, #002c8f 100%);
+  box-shadow: 0 8px 20px rgba(0, 44, 143, 0.25);
+}
+.journey-section h4{
+  font-size: 19px;
+  line-height: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.journey-section p{
+  font-size: 15px;
+  line-height: 24px;
+  margin: 0;
+}
+@media only screen and (max-width: 991px){
+  .journey-section .timeline{
+    grid-template-columns: 1fr 1fr;
+    row-gap: 45px;
+  }
+  .journey-section .timeline:before{
+    display: none;
+  }
+}
+@media only screen and (max-width: 499px){
+  .journey-section .timeline{
+    grid-template-columns: 1fr;
+  }
+  .group-vision .quote-box{
+    padding: 40px 25px;
+  }
+  .group-vision .quote{
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+/* ===== Our Brands ===== */
+.brands-section{
+  padding: 90px 0px 70px 0px;
+  background: linear-gradient(180deg, #f2f9ff 0%, #ffffff 100%);
+}
+.brands-section .sec-title{
+  margin-bottom: 50px;
+}
+.brands-section .brand-col{
+  margin-bottom: 30px;
+}
+.brands-section .brand-card{
+  height: 100%;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 25px 35px;
+  border-bottom: 4px solid #00c6ff;
+  box-shadow: 0 10px 30px rgba(0, 44, 143, 0.08);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.brands-section .brand-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 44, 143, 0.15);
+}
+.brands-section .brand-card .icon{
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #00c6ff 0%, #002c8f 100%);
+}
+.brands-section .brand-card h4{
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #002c8f;
+  margin-bottom: 6px;
+}
+.brands-section .brand-card p{
+  margin: 0;
+}
+
+/* ===== Footer: straight top edge (remove the template's wave shapes) ===== */
+.main-footer .pattern-layer .pattern-3,
+.main-footer .pattern-layer .pattern-2{
+  display: none;
+}
+.main-footer .footer-top{
+  padding-top: 90px;     /* template used 260px to make room for the wave */
+}
+/* the call-to-action strip's white bottom wave would also show above the footer on the Products page */
+.cta-section .pattern-layer .pattern-4{
+  display: none;
+}
+
+/* small white gap where the blue call-to-action strip sits directly above the footer */
+.cta-section + .main-footer{
+  margin-top: 50px;
+}
+
+/* ===== About page: Our Facility gallery ===== */
+.facility-gallery{
+  padding: 90px 0px 70px 0px;
+}
+.facility-gallery .sub-title{
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 10px;
+}
+.facility-gallery .sec-title{
+  margin-bottom: 50px;
+}
+.facility-gallery .gallery-col{
+  margin-bottom: 30px;
+}
+.facility-gallery .gallery-item{
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 44, 143, 0.10);
+}
+.facility-gallery .gallery-item img{
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+.facility-gallery .gallery-item:hover img{
+  transform: scale(1.06);
+}
+.facility-gallery .caption{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 30px 20px 15px;
+  font-family: 'Spartan', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(180deg, rgba(0,26,86,0) 0%, rgba(0,26,86,0.85) 100%);
+}
+
+/* simple photo viewer */
+.mz-lightbox{
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  background: rgba(0, 15, 50, 0.92);
+}
+.mz-lightbox.open{
+  display: flex;
+}
+.mz-lightbox img{
+  max-width: 100%;
+  max-height: 82vh;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+.mz-lightbox .mz-caption{
+  color: #ffffff;
+  margin-top: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+.mz-lightbox button{
+  position: absolute;
+  border: 0;
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 26px;
+  line-height: 50px;
+  cursor: pointer;
+}
+.mz-lightbox .mz-close{ top: 20px; right: 20px; }
+.mz-lightbox .mz-prev{ left: 20px; top: 50%; margin-top: -25px; }
+.mz-lightbox .mz-next{ right: 20px; top: 50%; margin-top: -25px; }
+
+/* ================= HOME: extra content ================= */
+.mz-process .sub-title,
+.mz-group-teaser .sub-title,
+.mz-facility-teaser .sub-title{
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 10px;
+}
+
+/* Stats band */
+.mz-stats{
+  padding: 0px 0px 90px 0px;
+}
+.mz-stats .stats-inner{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-radius: 24px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #001f66 0%, #002c8f 55%, #0a6fc2 100%);
+  box-shadow: 0 20px 50px rgba(0, 44, 143, 0.20);
+}
+.mz-stats .stat{
+  text-align: center;
+  padding: 40px 20px;
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+.mz-stats .stat:last-child{
+  border-right: 0;
+}
+.mz-stats h3{
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+.mz-stats p{
+  color: #cfeeff;
+  margin: 0;
+  font-size: 15px;
+  line-height: 24px;
+}
+@media only screen and (max-width: 991px){
+  .mz-stats .stats-inner{ grid-template-columns: 1fr 1fr; }
+  .mz-stats .stat:nth-child(2){ border-right: 0; }
+  .mz-stats .stat:nth-child(-n+2){ border-bottom: 1px solid rgba(255,255,255,0.12); }
+}
+@media only screen and (max-width: 499px){
+  .mz-stats h3{ font-size: 36px; line-height: 44px; }
+  .mz-stats .stat{ padding: 28px 12px; }
+}
+
+/* Process steps */
+.mz-process{
+  padding: 0px 0px 80px 0px;
+}
+.mz-process .sec-title{
+  margin-bottom: 50px;
+}
+.mz-process .step-col{
+  margin-bottom: 30px;
+}
+.mz-process .step{
+  position: relative;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 25px 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 44, 143, 0.08);
+  transition: transform 300ms ease;
+}
+.mz-process .step:hover{
+  transform: translateY(-6px);
+}
+.mz-process .num{
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: 'Spartan', sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  color: #e3f1fc;
+}
+.mz-process .icon{
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #00c6ff 0%, #002c8f 100%);
+}
+.mz-process h4{
+  font-size: 19px;
+  line-height: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mz-process p{
+  margin: 0;
+  font-size: 15px;
+  line-height: 25px;
+}
+
+/* Ambady Group teaser */
+.mz-group-teaser{
+  padding: 100px 0px 90px 0px;
+  background: #f2f9ff;
+}
+.mz-group-teaser .image img{
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 44, 143, 0.12);
+}
+.mz-group-teaser .content{
+  padding-left: 30px;
+}
+.mz-group-teaser h2{
+  font-size: 36px;
+  line-height: 46px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+.mz-group-teaser p{
+  margin-bottom: 22px;
+}
+.mz-group-teaser .tags{
+  margin-bottom: 30px;
+}
+.mz-group-teaser .tags li{
+  display: inline-block;
+  margin: 0 8px 10px 0;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #002c8f;
+  background: #ffffff;
+  border: 1px solid #cfe6f8;
+}
+@media only screen and (max-width: 991px){
+  .mz-group-teaser .content{ padding: 35px 0 0 0; }
+}
+@media only screen and (max-width: 499px){
+  .mz-group-teaser{ padding: 70px 0px 60px 0px; }
+  .mz-group-teaser h2{ font-size: 28px; line-height: 36px; }
+}
+
+/* Facility teaser button */
+.mz-facility-teaser .btn-box{
+  margin-top: 10px;
+}
+
+/* ===== New Mazira logo (mountain + leaf, about 2:1) sizes ===== */
+.main-header .logo-box{
+  padding: 12px 0px;
+}
+.main-header .logo-box .logo{
+  max-width: 175px;
+}
+.sticky-header .logo-box{
+  padding: 8px 0px;
+}
+.sticky-header .logo-box .logo{
+  max-width: 130px;
+}
+.mobile-menu .nav-logo img{
+  width: 200px;
+}
+.main-footer .logo-widget .footer-logo img{
+  width: 200px;
+}
+@media only screen and (max-width: 991px){
+  .main-header .logo-box .logo{ max-width: 150px; }
+}
+@media only screen and (max-width: 599px){
+  .main-header .logo-box .logo{ max-width: 130px; }
+}
+
+/* ===== HOME: welcome intro ===== */
+.mz-welcome{
+  padding: 110px 0px 90px 0px;
+}
+.mz-welcome .image img{
+  width: 100%;
+  border-radius: 24px;
+  box-shadow: 0 15px 40px rgba(0, 44, 143, 0.12);
+}
+.mz-welcome .content{
+  padding-left: 40px;
+}
+.mz-welcome .sub-title,
+.mz-range .sub-title{
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00a8e8;
+  margin-bottom: 10px;
+}
+.mz-welcome h2{
+  font-size: 38px;
+  line-height: 48px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+.mz-welcome p{
+  font-size: 17px;
+  line-height: 29px;
+  margin-bottom: 22px;
+}
+.mz-welcome .check-list{
+  margin-bottom: 32px;
+}
+.mz-welcome .check-list li{
+  position: relative;
+  padding-left: 34px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #172746;
+}
+.mz-welcome .check-list li i{
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 11px;
+  line-height: 22px;
+  text-align: center;
+  color: #ffffff;
+  background: #00c6ff;
+}
+@media only screen and (max-width: 991px){
+  .mz-welcome .content{ padding: 35px 0 0 0; }
+}
+@media only screen and (max-width: 499px){
+  .mz-welcome{ padding: 70px 0px 60px 0px; }
+  .mz-welcome h2{ font-size: 28px; line-height: 36px; }
+}
+
+/* ===== HOME: compact product range ===== */
+.mz-range{
+  padding: 20px 0px 100px 0px;
+}
+.mz-range .sec-title{
+  margin-bottom: 45px;
+}
+.mz-range .range-list{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 22px;
+  margin-bottom: 45px;
+}
+.mz-range .range-item{
+  display: block;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px 15px 18px;
+  box-shadow: 0 10px 30px rgba(0, 44, 143, 0.08);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.mz-range .range-item:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 44, 143, 0.15);
+}
+.mz-range .range-item .img{
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ffffff 0%, #eaf6fd 100%);
+  margin-bottom: 14px;
+}
+.mz-range .range-item img{
+  width: 100%;
+  height: auto;
+}
+.mz-range .range-item span{
+  font-family: 'Spartan', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #002c8f;
+}
+@media only screen and (max-width: 991px){
+  .mz-range .range-list{ grid-template-columns: repeat(3, 1fr); }
+}
+@media only screen and (max-width: 599px){
+  .mz-range .range-list{ grid-template-columns: repeat(2, 1fr); gap: 15px; }
+}
+
+/* Products page: card description */
+.shop-block-one .inner-box .lower-content p{
+  font-size: 15px;
+  line-height: 24px;
+  margin: -10px 0px 20px 0px;
+}
+.mz-welcome .content p + p{
+  margin-bottom: 30px;
+}
+
+/* smaller header logo */
+.main-header .logo-box .logo{ max-width: 140px; }
+.sticky-header .logo-box .logo{ max-width: 110px; }
+@media only screen and (max-width: 991px){
+  .main-header .logo-box .logo{ max-width: 125px; }
+}
+@media only screen and (max-width: 599px){
+  .main-header .logo-box .logo{ max-width: 110px; }
+}
+
+/* ===== Gallery page ===== */
+.gallery-page{
+  padding: 100px 0px 80px 0px;
+}
+.gallery-page .gallery-video{
+  max-width: 900px;
+  margin: 0 auto 50px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 44, 143, 0.15);
+}
+.gallery-page .gallery-video video{
+  display: block;
+  width: 100%;
+}
+.gallery-filter{
+  text-align: center;
+  margin-bottom: 40px;
+}
+.gallery-filter li{
+  display: inline-block;
+  margin: 0 5px 10px;
+}
+.gallery-filter button{
+  padding: 10px 26px;
+  border-radius: 30px;
+  border: 1px solid #cfe6f8;
+  background: #ffffff;
+  color: #002c8f;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 300ms ease;
+}
+.gallery-filter button:hover,
+.gallery-filter button.active{
+  background: #002c8f;
+  border-color: #002c8f;
+  color: #ffffff;
+}
+
+/* no text over gallery photos */
+.facility-gallery .caption{ display: none; }
+
+/* Inner page banners: a different photo per page (About & Products keep the bottles banner) */
+.mazira-page-title.pt-gallery{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/background/banner-gallery.webp);
+}
+.mazira-page-title.pt-distributor{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/background/banner-distributor.webp);
+}
+.mazira-page-title.pt-contact{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/background/banner-contact.webp);
+}
+.mazira-page-title.pt-about{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/gallery/facility-building.webp);
+  background-position: center 30%;
+}
+.mazira-page-title.pt-filling{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/background/banner-filling.webp);
+}
+
+/* space between the Vision section's wave and the footer (About page) */
+.chooseus-section + .main-footer{
+  margin-top: 60px;
+}
+
+/* ================= PHONE REFINEMENTS ================= */
+@media only screen and (max-width: 767px){
+  /* footer "Please Call Us" heading */
+  .main-footer .footer-top{ padding-top: 60px; padding-bottom: 50px; }
+  .main-footer .footer-top .text h2{ font-size: 24px; line-height: 34px; margin-bottom: 20px; }
+  .main-footer .widget-section{ padding-top: 40px; }
+  /* tighter section spacing */
+  .about-section, .mz-welcome, .mz-group-teaser, .journey-section, .brands-section,
+  .facility-gallery, .gallery-page, .distributor-section, .distributor-strip,
+  .shop-section.inner-page, .group-vision{ padding-top: 60px; padding-bottom: 50px; }
+  .group-vision{ padding-top: 0px; }
+  .chooseus-section.no-overlap{ padding-top: 70px; padding-bottom: 60px; }
+  .contact-style-two{ padding: 60px 0px; }
+  .contact-style-two .info-column{ margin-bottom: 40px; }
+  .mz-stats{ padding-bottom: 60px; }
+  .mz-range{ padding-bottom: 60px; }
+  .mz-process{ padding-bottom: 50px; }
+  .sec-title{ margin-bottom: 35px !important; }
+  .mazira-map iframe{ height: 300px; }
+  .cta-section + .main-footer, .chooseus-section + .main-footer{ margin-top: 30px; }
+  /* keep the WhatsApp button off the footer text */
+  .footer-bottom{ padding-bottom: 70px; }
+}
+
+/* remove thin blue line under the Vision section's white wave (wave image didn't fully reach the bottom edge) */
+.chooseus-section .shape-layer .shape-4{
+  bottom: -3px;
+  height: 66px;
+  background-size: 100% 100%;
+}

@@ -3,11 +3,11 @@
 // Sends each "Apply for Distributorship" form submission by email.
 
 // TODO: set the email address that should receive distributor applications.
-define('RECIPIENT_EMAIL', 'youremail@mail.com');
+define('RECIPIENT_EMAIL', 'barkafoods@gmail.com');
 // TODO: set a sender address on your own domain (many hosts reject mail without one).
 define('SENDER_EMAIL', 'no-reply@yourdomain.com');
 
-$back = 'index.html';
+$back = 'distributor.html';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: ' . $back . '#distributor');
