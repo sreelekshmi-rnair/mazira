@@ -428,7 +428,7 @@
 .mazira-page-title{
   padding: 120px 0px 110px 0px;
   background: linear-gradient(135deg, rgba(0,31,102,0.92) 0%, rgba(0,44,143,0.85) 50%, rgba(10,111,194,0.75) 100%),
-              url(../images/banner/hero-mazira.webp?v=2) center center / cover no-repeat;
+              url(../images/banner/hero-mazira.webp?v=3) center center / cover no-repeat;
 }
 .mazira-page-title h1{
   color: #ffffff;
@@ -1233,4 +1233,10 @@
   bottom: -3px;
   height: 66px;
   background-size: 100% 100%;
+}
+
+/* Products page banner: bottles on the bottling line */
+.mazira-page-title.pt-products{
+  background-image: linear-gradient(135deg, rgba(0,31,102,0.88) 0%, rgba(0,44,143,0.80) 50%, rgba(10,111,194,0.65) 100%), url(../images/background/banner-products.webp?v=1);
+  background-position: center center;
 }
